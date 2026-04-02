@@ -1,0 +1,186 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+/* body {
+    width: 1400px;
+    height: auto;
+} */
+nav {
+    width: 100%;
+    height: auto;
+    background-color: rgb(135, 152, 47);
+    position: fixed;
+} 
+nav ul {
+   padding: 10px;
+}
+nav ul li {
+    display: inline-block;
+    padding: 10px;
+
+}
+nav ul li a{
+      text-decoration: none;
+      color:black;
+      text-transform: uppercase;
+      padding: 10px;
+      font-size: 20px;
+}
+nav ul li a:hover {
+    background-color: rgb(199, 219, 85);
+}
+
+
+nav ul li .dropdown {
+    display: none;
+    position: absolute;
+    background-color: rgb(135, 152, 47);
+}
+nav ul li .dropdown li {
+    display: block;
+}
+nav ul li:hover .dropdown{
+    display: block;
+}
+#container{
+    background-image: url("img/background2.jpeg");
+    background-size: 100%;
+    background-repeat: no-repeat;
+    display: grid;
+    place-items: center;    /* Centers everything both ways at once */
+    height: 400px; 
+ 
+}
+.portfolio-image{
+
+    /* Size */
+  width: 180px;  /* Set a fixed size for the profile shot */
+  height: 180px; /* Width and height must be equal for a perfect circle */
+  
+  /* Soft & Round Styling */
+  object-fit: cover; /* Ensures the photo fills the circle without distortion */
+  border-radius: 50%; /* This creates the perfect round shape */
+ /*  border: 5px solid white; A thick white border adds separation */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1); /* This is the "soft" shadow effect */
+  margin-top: 60px;
+  margin-bottom: 20px;
+}
+
+.portfolio-title {
+    /* margin: 0; */
+    font-family: 'Arial ', sans-serif;
+    font-size: 2rem;
+    color: #333;
+  }
+  .portfolio-subtitle {
+    /* margin: 5px 0 0; */
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    font-size: 1rem;
+    color: #aba8a8;
+  }
+  .about-section {
+    padding: 60px 20px;
+    background-color: rgb(232, 227, 227);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container_about {
+    max-width: 1000px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+    padding: 20px;
+}
+  .prj_title{
+    font-family: 'Georgia', serif;;
+    font-size: 1.5rem;
+    color: #333;
+    width: 200px;
+    margin:auto;
+  }
+  /* .parent{
+    display: grid;
+    grid-row: auto;
+    width: 100%;
+    height: auto;
+    margin-left: 20px;
+  }
+  .card{
+     width: 200px;
+     height: 200px;
+     border: rgb(87, 227, 148);
+     /* display: inline-block;
+     padding: 10px;
+ } */
+ .parent_cards {
+  display: grid;
+  /* This creates columns that are at least 250px wide, but grow to fill space */
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px; /* Space between cards */
+  padding: 20px;
+  text-align: center;
+}
+
+/* 2. The Card Styling */
+.card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  overflow: hidden; /* Keeps the image inside the border radius */
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px); /* Lift effect on hover */
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.i {
+  color: gray;
+  display: block;
+  font-size: small;
+}
+.card-content {
+  padding: 15px;
+}
+  .container_section {
+    width: 500px;
+    margin: auto;
+  }
+  .row {
+    width: 500px;
+    margin: auto;
+  }
+  .col-1{
+    margin-top: 10px;
+
+  }
+  .col-2{
+    margin-top: 10px;
+  }
+  .form-control{
+    width: 400px;
+  }
+  footer{
+    width: 100%;
+    background-color: rgb(135, 152, 47);
+    text-align: center;
+   font-size: small;
+  }
+  .contact
+{
+    width: 500px;
+    margin: 10px auto;
+    padding: 20px;
+    background-color: lightgray;
+  }
+

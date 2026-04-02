@@ -1,0 +1,107 @@
+<html>
+    <head>
+        <title>My Portfolio</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+        <link href="Portfolio.css" rel="stylesheet" type="text/css" >
+    </head>
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <!-- <li><a href="">My Skills</a></li> -->
+                    <li><a href="#Projects">My Projects</a>
+                        <ul class="dropdown">
+                            <li>موقع الشاعر عبدالله معجب </li>
+                            <li>موقع تعريفي بمن أنا</li>
+                        </ul>
+                    </li>
+                    <li><a href="#about-section">About Us</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </nav>
+            <div id="container">
+                   
+                    <img class="portfolio-image" src="img/Me3.png" alt="My Profile Photo" width="100" height="200">
+                    <h2 class="portfolio-title">Sameha Moogab</h2>
+                    <span class="portfolio-subtitle"> Full-stack Developer</span>
+                   
+            </div>
+        </header>
+        <section class="about-section">
+          <div class="container_about">
+              <div class="about-content">
+                  <h2>SAMEHA ABDULLAH M. MOOGAB</h2><br>
+                  <p>I completed my master's degree in computer science from the faculty of Computer Science and IT at Sana’a University. I have held many positions in both private and public companies in my country.
+                  </p>
+              </div>
+          </div>
+      </section>
+        <h2 class="prj_title">My Projects</h2>
+        <div id="Projects" class="parent_cards">
+          
+          <br>
+          <div class="card">
+            <img src="img/poat.JPG">
+            <div class="card-content">
+              <h2>موقع الشاعر عبدالله معجب</h2>
+              <p>موقع باللغة العربية لتصفح اشعار وداووين الشاعر تم عمله ب <span class="i">HTMLوBootstrapوPHP</span></p>
+              <!-- <button>Learn More</button> -->
+            </div>
+          </div>
+          <div class="card">
+            <img src="img/sam.JPG">
+            <div class="card-content">
+              <h2>موقع تعريفي بسميحة عبدالله معجب</h2>
+              <p>موقع بسيط تم عمله ب<span class="i">HTMLوCSS</span></p>
+              <!-- <button>Learn More</button> -->
+            </div>
+          </div>
+        </div>
+        <hr>
+            <section id="contact" class="contact section">
+
+              <!-- Section Title -->
+              <div class="container_section">
+                <h2 >Contact Us</h2>
+                <span><i>sameeha.moogab@gmail.com</i></span>
+              </div><!-- End Section Title -->
+    
+              <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="300">
+                <div class="row">
+    
+                  <div class="col-1">
+                    <input type="text" name="name" class="form-control" placeholder="الاسم" required="">
+                  </div>
+    
+                  <div class="col-1">
+                    <input type="email" class="form-control" name="email" placeholder="البريد الإلكتروني" required="">
+                  </div>
+    
+                  <div class="col-2">
+                    <input type="text" class="form-control" name="subject" placeholder="الموضوع" required="">
+                  </div>
+    
+                  <div class="col-2">
+                    <textarea class="form-control" name="message" rows="6" placeholder="اكتب رسالتك هنا"
+                      required=""></textarea>
+                  </div>
+    
+                  <!-- <div class="col-md-12 text-center">
+                    <div class="loading">جاري التحميل</div>
+                    <div class="error-message"></div>
+                    <div class="sent-message">تم إرسال رسالتك. شكراً لك!</div>
+    
+                    <button type="submit">إرسال الرسالة</button>
+                  </div> -->
+    
+                </div>
+              </form><!-- End Contact Form -->
+    
+          </section><!-- /Contact Section  -->
+          <footer>
+            <span>Copyrights@2026</span>
+        </footer>
+    </body>
+</html>
